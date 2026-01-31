@@ -1,0 +1,5 @@
+category,total_violations,avg_violation_amount,max_violation_amount
+food_expense,25,128.8,220.0
+resting_expense,20,570.0,1100.0
+total_expense,29,1459.3103448275863,3200.0
+travel_expense,17,641.1764705882352,1200.0
