@@ -58,3 +58,32 @@ Provides an audit-ready compliance log for review by finance or management teams
 
 1. Clone the repository
 2. Install dependencies:
+
+3. Run the analysis using:
+- Jupyter Notebook: `notebooks/expense_intelligence.ipynb`
+- OR Python script: `src/main.py`
+
+---
+
+## 📈 Insights Generated
+- Identification of high-spending employees
+- Expense categories with frequent violations
+- Excess spending amounts beyond allowed limits
+- Audit-ready compliance reports
+
+---
+
+## 🔮 Future Enhancements
+- PostgreSQL database integration
+- OCR-based receipt ingestion
+- AI-based anomaly detection
+- Role-based dashboards for employees and managers
+- Web application interface
+
+---
+
+## 👤 Author
+**Devu**  
+Aspiring Data Scientist  
+Focused on building real-world, industry-relevant data and AI systems
+
